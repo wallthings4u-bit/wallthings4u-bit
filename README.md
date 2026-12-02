@@ -1,10 +1,5 @@
-# Hi there, I'm wallthings4u-bit 👋
+## ポートフォリオ概要（Cloud / Data Engineering）
 
-**Cloud / Data Engineering | AWS (SAA / DVA / DEA) | Terraform, Docker, Python**
+**保有資格・主要技術**: AWS (SAA / DVA / DEA) | Terraform | Docker | Python | GitHub Actions
 
-AWS を中心としたサーバーレス・データエンジニアリング基盤、生成 AI アプリ、セキュリティ自動化の設計・構築を行っています。
-
----
-
-## 🌐 ライブデモ・ポートフォリオ
-公開中のアプリケーションやリポジトリの詳細は、[GitHub リポジトリ](https://github.com) よりご確認いただけます。
+AWSを活用したサーバーレスデータ基盤や生成AIアプリ、セキュリティ監視などの構築経験をまとめています。各種リポジトリやデモの詳細は GitHub プロフィールをご確認ください。
