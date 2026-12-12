@@ -1,4 +1,4 @@
-## ポートフォリオ概要（Cloud / Data Engineering）
+## ポートフォリオ概要（Cloud / Data / AI）
 
 **保有資格・主要技術**: AWS (SAA / DVA / DEA) | Terraform | Docker | Python | GitHub Actions
 
